@@ -2,7 +2,7 @@
 
 **Integrated ERP · Business intelligence · Operational analytics**
 
-![Status](https://img.shields.io/badge/status-work_in_progress-168d91) ![Version](https://img.shields.io/badge/validated-v3.1.0-168d91)
+**Status:** Work in progress · **Validated baseline:** v3.1.0 · **Next candidate:** v3.2.0
 
 Meridian is an independent enterprise management and data engineering laboratory. It simulates an industrial and commercial organisation to explore integrated business processes, transactional integrity, commercial planning, controlling, analytics and decision support.
 
@@ -19,7 +19,7 @@ flowchart LR
     API --> DB[(PostgreSQL 16)]
     DB --> SQL[Analytical views]
     SQL --> BI[Power BI Desktop]
-    API -. Candidate v3.2 .-> AI[Ollama / Qwen 2.5 3B]
+    API -.-> AI["Ollama / Qwen 2.5 3B (v3.2 candidate)"]
 ```
 
 | Layer | Technology |
