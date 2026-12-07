@@ -1,0 +1,39 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# Python / Node
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+node_modules/
+dist/
+# Local data and backups
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.bak
+*.log
+backup*/
+backups/
+*.zip
+*-report.txt
+audit*.txt
+economic-audit*.txt
+bi-validation.txt
+ai-validation.json
+# Power BI local artefacts (keep PBIP/PBIR/TMDL text sources)
+*.pbix
+*.pbit
+.pbi/
+**/.pbi/
+localSettings.json
+cache.abf
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
